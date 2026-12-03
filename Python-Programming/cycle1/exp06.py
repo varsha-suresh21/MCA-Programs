@@ -25,4 +25,5 @@ else:
     print(" The Sum of both List1 and List2 are NOT same")
     
 list3 = [each for each in list1 if each in list2]
-print("Same Members are:",list3)
+print("Same Members are:",list3)
+
